@@ -58,6 +58,7 @@ def conduct_experiment_seg(model_selection, timestamp_path, dataset, lr_left, lr
                 }
             ],
             "trialTemplate": {
+                "retain": True,
                 "primaryContainerName": "training-container",
                 "trialParameters": [
                     {"name": "learningRate", "description": "Learning rate", "reference": "learning-rate"},
@@ -214,6 +215,7 @@ def conduct_experiment_od(model_selection, timestamp_path, dataset, lr_left, lr_
                 }
             ],
             "trialTemplate": {
+                "retain": True,
                 "primaryContainerName": "training-container",
                 "trialParameters": [
                     {"name": "learningRate", "description": "Learning rate", "reference": "learning-rate"},
@@ -376,6 +378,7 @@ def conduct_experiment_cls(model_selection, timestamp_path, dataset, lr_left, lr
                 }
             ],
             "trialTemplate": {
+                "retain": True,
                 "primaryContainerName": "training-container",
                 "trialParameters": [
                     {"name": "learningRate", "description": "Learning rate", "reference": "learning-rate"},
